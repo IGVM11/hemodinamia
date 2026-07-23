@@ -1,0 +1,46 @@
+ACTUALIZACIÓN V19 — ERIO EN DOS HOJAS
+=====================================
+
+Este ZIP es un actualizador para la versión V18 de Triage Obstétrico.
+No borra la base de datos ni modifica los registros guardados.
+
+CAMBIOS
+-------
+- El formato individual de Triage continúa en una sola hoja.
+- El formato individual ERIO queda dividido intencionalmente en dos hojas.
+- La segunda hoja inicia en “VIII. Personal que acude al llamado”.
+- La segunda hoja contiene el cierre del evento.
+- Se amplía considerablemente el espacio físico para las firmas del responsable de activación y del responsable del cierre.
+- Se repite el encabezado institucional en la segunda hoja.
+
+INSTALACIÓN
+-----------
+1. Descomprime este ZIP.
+2. Copia actualizar_v19.php dentro de la carpeta actual:
+
+   C:\xampp\htdocs\Triage_Obstetrico\
+
+3. Enciende Apache.
+4. Abre en la computadora:
+
+   http://localhost/Triage_Obstetrico/actualizar_v19.php
+
+5. Presiona “Aplicar actualización V19”.
+6. Cierra las pestañas antiguas del tablero en computadora y tablets.
+7. Abre nuevamente:
+
+   http://IP-DE-LA-COMPUTADORA/Triage_Obstetrico/?v=19
+
+8. Imprime una activación ERIO para comprobar las dos hojas.
+
+RESPALDO
+--------
+El actualizador genera automáticamente una copia del archivo modificado con un nombre similar a:
+
+archivo.js.v18_backup_20260723_120000
+
+IMPORTANTE
+----------
+- No vuelvas a importar instalar.sql.
+- No elimina MySQL, folios, sincronización ni respaldo offline.
+- Después de confirmar que todo funciona, puedes borrar actualizar_v19.php.
